@@ -44,12 +44,12 @@ This course introduces students to computer science.  Students will design softw
 <tr>
  <td><b>Digital Scholar</b></td>
  <td>Students will learn to analyze the impact of emerging technologies on society and the environment, as well as ethical concerns related therein. Students are also learning to investigate post-secondary education and career prospects related to a career in a computing-related field.</td>
- <td><b>Projects could include:</b><br/>Post Secondary Opportunities, Emerging Technologies</td>
+ <td><b>Projects could include:</b><br/>Post Secondary Opportunities, Emerging Technologies, Scholarly Discourse</td>
 </tr>
 <tr>
  <td><b>Final Summative Task</b></td>
  <td>A final task in the last two to three weeks of the course where students showcase their best learning in a meaningful way. All work is done in class during class time.</td>
- <td>Portfolio and Reflective Task</td>
+ <td>Examination (Programming) <br/>Portfolio and Reflective Task</td>
 </tr>
 </table>
 
