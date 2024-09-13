@@ -39,7 +39,7 @@ This course introduces students to computer science.  Students will design softw
 <tr>
  <td><b>Programming Concepts</b></td>
  <td>Students will learn to work with different data structures in simple computer programs. Students will also learn to test, create, format, analyze, and document simple modular computer programs to ensure accuracy and clarity.</td>
- <td><b>Projects could include:</b><br/>Programming Assignment 1, Programming Assignment 2</td>
+ <td><b>Projects could include:</b><br/>Programming Assignment 1, Programming Assignment 2, <br/> Testing</td>
 </tr>
 <tr>
  <td><b>Digital Scholar</b></td>
