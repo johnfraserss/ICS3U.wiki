@@ -24,7 +24,7 @@ Your lesson should include:
 |  | (10) An in-depth detailed comparison between functions of applications, programming languages, and operating systems. (C3.5) | 
 |  | (11) Create multiple testing plan templates (different tools for each, i.e. sheets, docs, etc.), describe what it is, and demonstrate how to use the template for testing computer programs. (B4.4)
 |  | (12) What the negative effects are of computers on the environment and on human health. (D1.1)| 
-|  | (13) A government agency and a community partner that provide resources and guidance for environmental stewardship and a detailed analysis of what they are *actually* doing (not just based on their own website data). (D1.4)| 
+|  | (13) A government agency and a community partner that provide resources and guidance for environmental stewardship and a detailed analysis of what they are *actually* doing (not just based on their own website data). Relate your work to class. (D1.4)| 
 |  | (14) An area of collaborative research between computer science and another field, and how the field would be different if computer science was not involved. (D2.2)| 
 
 See your teacher for specific presentation dates.
