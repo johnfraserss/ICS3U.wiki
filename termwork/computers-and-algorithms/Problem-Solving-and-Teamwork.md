@@ -26,7 +26,6 @@ Your lesson should include:
 |  | (12) What the negative effects are of computers on the environment and on human health. (D1.1)| 
 |  | (13) A government agency and a community partner that provide resources and guidance for environmental stewardship and a detailed analysis of what they are *actually* doing (not just based on their own website data). (D1.4)| 
 |  | (14) An area of collaborative research between computer science and another field, and how the field would be different if computer science was not involved. (D2.2)| 
-|  | (15) Identify groups and programs that are available to support students who are interested in pursuing _non-traditional_ career choices related to information systems and computer science. (D3.4) | 
 
 See your teacher for specific presentation dates.
 
