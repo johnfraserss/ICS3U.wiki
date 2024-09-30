@@ -24,25 +24,27 @@ The information below is for guidance only. Please see your teacher for more inf
 * [Scholarly Discourse](./Scholarly-Discourse)
 
 ## Python Notes
-* [Assertions](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/22%20-%20assertions)
+* [Assertions](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/23%20-%20assertions)
 * [Conditional Statements (if)](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/12%20-%20conditional_statements%20(if))
 * [Constants and Variables](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/11%20-%20constants_and_variables)
-* [Data Verification](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/24%20-%20data%20verification)
-* [Defining Custom Functions](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/15%20-%20functions)
-* [Dictionaries](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/30%20-%20dictionaries)
-* [Exceptions](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/23%20-%20exceptions)
-* [Formal Documentation (docstrings)](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/20%20-%20formal_documentation)
+* [Defining Custom Functions](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/20%20-%20functions)
+* [Dictionaries](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/17%20-%20dictionaries)
+* [Exceptions](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/22%20-%20exceptions)
+* [Formal Documentation (docstrings)](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/21%20-%20docstrings)
 * [Headers](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/00%20-%20new_file)
 * [Lists](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/14%20-%20lists)
-* [Logging](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/21%20-%20logging)
 * [Repetition Structures (while and for)](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/13%20-%20looping_structures%20(while%20and%20for))
-* [String Manipulation](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/31%20-%20string_manipulation)
+* [Sets](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/34%20-%20sets)
+* [String Manipulation](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/24%20-%20string%20manipulation)
+* [Tuples](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/33%20-%20tuples)
+
 
 ### Enrichment Notes
+* [Logging](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/30%20-%20logging)
+* [Data Verification](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/31%20-%20data%20verification)
 * [File Reading](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/32a%20-%20file_reading)
 * [File Writing](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/32b%20-%20file_writing)
-* [Tuples](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/33%20-%20tuples)
-* [Sets](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/34%20-%20sets)
+
 
 <!--
 ## JavaScript Notes
