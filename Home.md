@@ -34,17 +34,16 @@ The information below is for guidance only. Please see your teacher for more inf
 * [Headers](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/00%20-%20new_file)
 * [Lists](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/14%20-%20lists)
 * [Repetition Structures (while and for)](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/13%20-%20looping_structures%20(while%20and%20for))
-* [Sets](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/34%20-%20sets)
+* [Sets](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/15%20-%20sets)
 * [String Manipulation](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/24%20-%20string%20manipulation)
-* [Tuples](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/33%20-%20tuples)
+* [Tuples](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/16%20-%20tuples)
 
 
 ### Enrichment Notes
-* [Logging](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/30%20-%20logging)
 * [Data Verification](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/31%20-%20data%20verification)
 * [File Reading](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/32a%20-%20file_reading)
 * [File Writing](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/32b%20-%20file_writing)
-
+* [Logging](https://github.com/johnfraserss/ICS3U/tree/main/python-notes/30%20-%20logging)
 
 <!--
 ## JavaScript Notes
