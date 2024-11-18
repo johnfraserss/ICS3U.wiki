@@ -13,8 +13,7 @@
 
 #### &#x1F4D8; Programming Concepts
 
-* [Programming - Assignment 1](./Programming-Assignment-1)
-* [Programming - Assignment 2](./Programming-Assignment-2)
+* [Putting It All Together](./Putting-It-All-Together)
 
 #### &#x1F4D7; Digital Scholar
 
